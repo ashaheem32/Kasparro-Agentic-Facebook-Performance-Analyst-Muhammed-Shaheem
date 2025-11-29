@@ -1,0 +1,36 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "hypothesis": "2 creative(s) have CTR 20%+ below average (0.0123), suggesting creative fatigue or poor ad copy.",
+      "type": "creative",
+      "direction": "decrease",
+      "supporting_metrics": [
+        {
+          "metric": "ctr",
+          "value": 0.009073188743582865,
+          "slice": "Seamless confidence for every "
+        },
+        {
+          "metric": "ctr",
+          "value": 0.00968973055205165,
+          "slice": "Ultra\u2011soft waistband, no marks"
+        }
+      ],
+      "suggested_test": "chi-square",
+      "confidence": 0.7,
+      "notes": "Creative performance analysis based on query focus"
+    }
+  ],
+  "summary_conclusion": "Analyzed 1 hypotheses for causal analysis. Primary issues: creative.",
+  "next_steps": [
+    "Validate insight_1 using chi-square"
+  ],
+  "query_context": {
+    "original_query": "Which campaigns have low CTR and why?",
+    "analysis_type": "causal",
+    "focus_areas": [
+      "campaign"
+    ]
+  }
+}

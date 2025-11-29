@@ -1,0 +1,88 @@
+{
+  "query_summary": "Why did ROAS drop in the last week?",
+  "query_type": "causal",
+  "focus_metrics": [
+    "roas",
+    "revenue",
+    "spend"
+  ],
+  "focus_dimensions": [
+    "creative",
+    "audience",
+    "campaign"
+  ],
+  "time_window_days": 7,
+  "assumptions": [
+    "Dataset contains 'date','campaign_name','adset_name','spend','impressions','clicks','ctr','purchases','revenue','roas','creative_type','creative_message','audience_type','platform','country'.",
+    "Time-zone normalized; no multiple currencies"
+  ],
+  "plan": [
+    {
+      "id": "p1",
+      "description": "Analyze roas, revenue, spend trends over time",
+      "data_slice": {
+        "start_date": "2025-11-22",
+        "end_date": "2025-11-29",
+        "filters": {}
+      },
+      "aggregation": "daily",
+      "metrics": [
+        "roas",
+        "revenue",
+        "spend"
+      ],
+      "rationale": "Track causal patterns in key metrics"
+    },
+    {
+      "id": "p2",
+      "description": "Breakdown by creative type and message to identify performance drivers",
+      "data_slice": {
+        "start_date": "2025-11-22",
+        "end_date": "2025-11-29",
+        "filters": {}
+      },
+      "aggregation": "daily",
+      "metrics": [
+        "roas",
+        "revenue",
+        "spend"
+      ],
+      "dimension": "creative",
+      "rationale": "Identify creative-level issues for causal analysis"
+    },
+    {
+      "id": "p3",
+      "description": "Compare recent vs historical performance to identify changes",
+      "data_slice": {
+        "recent_start": "2025-11-27",
+        "recent_end": "2025-11-29",
+        "baseline_start": "2025-11-22",
+        "baseline_end": "2025-11-27",
+        "filters": {}
+      },
+      "aggregation": "period_comparison",
+      "metrics": [
+        "roas",
+        "revenue",
+        "spend"
+      ],
+      "rationale": "Identify what changed between periods"
+    }
+  ],
+  "required_outputs": {
+    "aggregations": [
+      "timeseries_by_campaign",
+      "by_adset",
+      "by_creative",
+      "audience_cohort_metrics"
+    ],
+    "tables": [
+      "top_creatives_sample",
+      "campaign_summary"
+    ],
+    "plots": [
+      "roas_trend",
+      "revenue_trend"
+    ]
+  }
+}

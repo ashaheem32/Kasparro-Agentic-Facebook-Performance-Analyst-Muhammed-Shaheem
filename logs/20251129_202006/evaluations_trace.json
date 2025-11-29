@@ -1,0 +1,27 @@
+{
+  "evaluations": [
+    {
+      "hypothesis_id": "insight_1",
+      "test_run": "chi-square",
+      "test_details": {
+        "statistic": 14668.83149513497,
+        "p_value": 0.0,
+        "effect_size": 0.0,
+        "ci_lower": null,
+        "ci_upper": null
+      },
+      "sample_sizes": {
+        "groups_tested": 10
+      },
+      "decision": "confirmed",
+      "overall_confidence": 0.7,
+      "evidence_summary": "Chi-square indicates significant distribution change across creatives"
+    }
+  ],
+  "overall_diagnostics": [
+    "Primary drivers identified and evaluated. See evaluations for details."
+  ],
+  "recommendations_for_action": [
+    "If confirmed, rotate creatives and run A/B tests; if inconclusive, increase sample by expanding window."
+  ]
+}

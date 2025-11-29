@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 install:*)",
+      "Bash(python3:*)",
+      "Bash(tree:*)",
+      "Bash(chmod:*)",
+      "Bash(make list-runs:*)",
+      "Bash(cat:*)",
+      "Bash(make help:*)",
+      "Bash(make compare:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

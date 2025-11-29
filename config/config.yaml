@@ -1,0 +1,43 @@
+# Kasparro Agentic FB Analyst - Configuration
+
+# System settings
+python_version: "3.10"
+random_seed: 42
+
+# Data paths
+data:
+  use_sample_data: false
+  full_csv_path: "data/raw/facebook_ads_synthetic.csv"
+  sample_csv_path: "data/sample_fb_ads.csv"
+
+# Output paths
+output:
+  reports_dir: "reports"
+  insights_file: "reports/insights.json"
+  creatives_file: "reports/creatives.json"
+  report_file: "reports/report.md"
+  logs_dir: "logs"
+  use_timestamps: true  # Save reports in timestamped subdirectories (e.g., reports/20251129_120530/)
+
+# Agent thresholds
+thresholds:
+  confidence_min: 0.6
+  retry_max: 2
+  low_ctr_threshold: 0.01
+  low_roas_threshold: 3.0
+
+# Statistical test parameters
+statistics:
+  alpha: 0.05
+  min_sample_size: 30
+
+# Creative generation
+creative:
+  max_suggestions_per_campaign: 3
+  min_creative_examples: 2
+
+# Logging
+logging:
+  level: "INFO"
+  format: "json"
+  include_traces: true

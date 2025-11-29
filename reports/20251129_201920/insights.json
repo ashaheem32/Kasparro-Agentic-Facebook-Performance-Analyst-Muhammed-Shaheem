@@ -1,0 +1,38 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "hypothesis": "ROAS in 'Broad' audience is nanx lower than 'Broad', indicating potential audience saturation or poor targeting.",
+      "type": "audience",
+      "direction": "decrease",
+      "supporting_metrics": [
+        {
+          "metric": "roas",
+          "value": NaN,
+          "slice": "Broad"
+        },
+        {
+          "metric": "roas",
+          "value": NaN,
+          "slice": "Broad"
+        }
+      ],
+      "suggested_test": "two-proportion z-test",
+      "confidence": 0.65,
+      "notes": "Query-specific insight for: diagnostic analysis"
+    }
+  ],
+  "summary_conclusion": "Analyzed 1 hypotheses for diagnostic analysis. Primary issues: audience.",
+  "next_steps": [
+    "Validate insight_1 using two-proportion z-test"
+  ],
+  "query_context": {
+    "original_query": "Analyze ROAS drop in last 7 days",
+    "analysis_type": "diagnostic",
+    "focus_areas": [
+      "creative",
+      "audience",
+      "campaign"
+    ]
+  }
+}

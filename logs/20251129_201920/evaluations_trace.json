@@ -1,0 +1,28 @@
+{
+  "evaluations": [
+    {
+      "hypothesis_id": "insight_1",
+      "test_run": "two-proportion z-test",
+      "test_details": {
+        "statistic": 31.750031750047626,
+        "p_value": 0.0,
+        "effect_size": -0.004,
+        "ci_lower": null,
+        "ci_upper": null
+      },
+      "sample_sizes": {
+        "group_A": 1000000,
+        "group_B": 1000000
+      },
+      "decision": "confirmed",
+      "overall_confidence": 0.72,
+      "evidence_summary": "CTR moved from 0.0100 to 0.0060"
+    }
+  ],
+  "overall_diagnostics": [
+    "Primary drivers identified and evaluated. See evaluations for details."
+  ],
+  "recommendations_for_action": [
+    "If confirmed, rotate creatives and run A/B tests; if inconclusive, increase sample by expanding window."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "query_summary": "Which campaigns have low CTR and why?",
+  "query_type": "causal",
+  "focus_metrics": [
+    "ctr",
+    "impressions",
+    "clicks"
+  ],
+  "focus_dimensions": [
+    "campaign"
+  ],
+  "time_window_days": 90,
+  "assumptions": [
+    "Dataset contains 'date','campaign_name','adset_name','spend','impressions','clicks','ctr','purchases','revenue','roas','creative_type','creative_message','audience_type','platform','country'.",
+    "Time-zone normalized; no multiple currencies"
+  ],
+  "plan": [
+    {
+      "id": "p1",
+      "description": "Analyze ctr, clicks, impressions trends over time",
+      "data_slice": {
+        "start_date": "2025-08-31",
+        "end_date": "2025-11-29",
+        "filters": {}
+      },
+      "aggregation": "weekly",
+      "metrics": [
+        "ctr",
+        "clicks",
+        "impressions"
+      ],
+      "rationale": "Track causal patterns in key metrics"
+    },
+    {
+      "id": "p2",
+      "description": "Breakdown by campaign to compare performance",
+      "data_slice": {
+        "start_date": "2025-08-31",
+        "end_date": "2025-11-29",
+        "filters": {}
+      },
+      "aggregation": "weekly",
+      "metrics": [
+        "ctr",
+        "clicks",
+        "impressions"
+      ],
+      "dimension": "campaign",
+      "rationale": "Identify campaign-level issues for causal analysis"
+    },
+    {
+      "id": "p3",
+      "description": "Compare recent vs historical performance to identify changes",
+      "data_slice": {
+        "recent_start": "2025-10-30",
+        "recent_end": "2025-11-29",
+        "baseline_start": "2025-08-31",
+        "baseline_end": "2025-10-30",
+        "filters": {}
+      },
+      "aggregation": "period_comparison",
+      "metrics": [
+        "ctr",
+        "clicks",
+        "impressions"
+      ],
+      "rationale": "Identify what changed between periods"
+    }
+  ],
+  "required_outputs": {
+    "aggregations": [
+      "timeseries_by_campaign",
+      "by_adset",
+      "by_creative",
+      "audience_cohort_metrics"
+    ],
+    "tables": [
+      "top_creatives_sample",
+      "campaign_summary"
+    ],
+    "plots": [
+      "ctr_trend",
+      "clicks_trend"
+    ]
+  }
+}

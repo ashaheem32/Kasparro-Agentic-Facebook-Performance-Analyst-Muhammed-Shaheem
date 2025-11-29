@@ -1,0 +1,38 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "hypothesis": "ROAS in 'Broad' audience is nanx lower than 'Broad', indicating potential audience saturation or poor targeting.",
+      "type": "audience",
+      "direction": "decrease",
+      "supporting_metrics": [
+        {
+          "metric": "roas",
+          "value": NaN,
+          "slice": "Broad"
+        },
+        {
+          "metric": "roas",
+          "value": NaN,
+          "slice": "Broad"
+        }
+      ],
+      "suggested_test": "two-proportion z-test",
+      "confidence": 0.65,
+      "notes": "Query-specific insight for: causal analysis"
+    }
+  ],
+  "summary_conclusion": "Analyzed 1 hypotheses for causal analysis. Primary issues: audience.",
+  "next_steps": [
+    "Validate insight_1 using two-proportion z-test"
+  ],
+  "query_context": {
+    "original_query": "Why did ROAS drop in the last week?",
+    "analysis_type": "causal",
+    "focus_areas": [
+      "creative",
+      "audience",
+      "campaign"
+    ]
+  }
+}

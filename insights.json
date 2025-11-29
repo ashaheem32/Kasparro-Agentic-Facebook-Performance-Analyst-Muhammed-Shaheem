@@ -1,0 +1,41 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "hypothesis": "CTR in 'broad_interest' audience appears low relative to other cohorts, potentially causing ROAS decline.",
+      "type": "creative",
+      "direction": "decrease",
+      "supporting_metrics": [
+        {
+          "metric": "ctr",
+          "value": 0.009225806451612903,
+          "slice": "broad_interest (recent)"
+        }
+      ],
+      "suggested_test": "two-proportion z-test",
+      "confidence": 0.6,
+      "notes": "Rule-based initial hypothesis; evaluate with statistical test."
+    },
+    {
+      "id": "insight_2",
+      "hypothesis": "Top creatives concentrate impressions and may be underperforming relative to average ROAS.",
+      "type": "audience",
+      "direction": "decrease",
+      "supporting_metrics": [
+        {
+          "metric": "top3_impression_share",
+          "value": 1.0,
+          "slice": "top 3 creatives"
+        }
+      ],
+      "suggested_test": "chi-square",
+      "confidence": 0.55,
+      "notes": "If share > 0.5 and these creatives have lower ROAS, audience fatigue may occur."
+    }
+  ],
+  "summary_conclusion": "Preliminary insights identify creative-driven CTR issues in broad audiences. Run quantitative tests.",
+  "next_steps": [
+    "Run z-test for CTR pre/post change date",
+    "Run chi-square across creatives by time segment"
+  ]
+}

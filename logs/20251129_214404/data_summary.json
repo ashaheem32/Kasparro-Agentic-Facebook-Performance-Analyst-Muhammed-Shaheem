@@ -1,0 +1,3540 @@
+{
+  "data_summary": {
+    "date_range": {
+      "min_date": "2025-01-01",
+      "max_date": "2025-03-31",
+      "days": 90
+    },
+    "total_spend": 2105579.9,
+    "total_impressions": 1190236513,
+    "total_clicks": 15071264,
+    "total_purchases": 341144,
+    "overall_roas": 5.8253314063265895
+  },
+  "aggregations": {
+    "timeseries_by_campaign": {
+      "columns": [
+        "date",
+        "campaign_name",
+        "spend",
+        "impressions",
+        "clicks",
+        "ctr",
+        "purchases",
+        "revenue",
+        "roas"
+      ],
+      "sample_rows": [
+        {
+          "date": "2025-03-25 00:00:00",
+          "campaign_name": "Men Bold Colors Drop",
+          "spend": 1519.92,
+          "impressions": 2242528,
+          "clicks": 15989.0,
+          "purchases": 175,
+          "revenue": 5544.26,
+          "ctr": 0.007129899827337719,
+          "roas": 3.647731459550503
+        },
+        {
+          "date": "2025-02-15 00:00:00",
+          "campaign_name": "MEN Signature Soft",
+          "spend": 2885.42,
+          "impressions": 1905054,
+          "clicks": 19663.0,
+          "purchases": 200,
+          "revenue": 5195.66,
+          "ctr": 0.010321492199171257,
+          "roas": 1.8006598692737972
+        },
+        {
+          "date": "2025-01-10 00:00:00",
+          "campaign_name": "women Summer Invisible",
+          "spend": 2291.87,
+          "impressions": 1795537,
+          "clicks": 17896.0,
+          "purchases": 362,
+          "revenue": 12588.6,
+          "ctr": 0.009966934683050252,
+          "roas": 5.492719918669035
+        },
+        {
+          "date": "2025-01-14 00:00:00",
+          "campaign_name": "WOMEN Seamless Everyday",
+          "spend": 1000.9799999999999,
+          "impressions": 1680839,
+          "clicks": 15807.0,
+          "purchases": 216,
+          "revenue": 15561.69,
+          "ctr": 0.009404232053159167,
+          "roas": 15.54645447461488
+        },
+        {
+          "date": "2025-01-27 00:00:00",
+          "campaign_name": "Men Premium Modal",
+          "spend": 2044.9099999999999,
+          "impressions": 1654930,
+          "clicks": 19196.0,
+          "purchases": 647,
+          "revenue": 21203.05,
+          "ctr": 0.011599282144864134,
+          "roas": 10.36869593282834
+        },
+        {
+          "date": "2025-01-06 00:00:00",
+          "campaign_name": "MEN Signature Soft",
+          "spend": 2000.55,
+          "impressions": 1654461,
+          "clicks": 28645.0,
+          "purchases": 175,
+          "revenue": 3415.58,
+          "ctr": 0.01731379585254654,
+          "roas": 1.7073204868661118
+        },
+        {
+          "date": "2025-02-25 00:00:00",
+          "campaign_name": "women Summer Invisible",
+          "spend": 2821.01,
+          "impressions": 1597196,
+          "clicks": 16974.0,
+          "purchases": 372,
+          "revenue": 14365.98,
+          "ctr": 0.010627374473765274,
+          "roas": 5.092495241066143
+        },
+        {
+          "date": "2025-03-19 00:00:00",
+          "campaign_name": "Women | Studio Sports",
+          "spend": 2388.22,
+          "impressions": 1551054,
+          "clicks": 10817.0,
+          "purchases": 628,
+          "revenue": 21345.66,
+          "ctr": 0.006973967379601226,
+          "roas": 8.937895168786795
+        },
+        {
+          "date": "2025-01-03 00:00:00",
+          "campaign_name": "MEN Signature Soft",
+          "spend": 2141.6,
+          "impressions": 1542022,
+          "clicks": 25853.0,
+          "purchases": 144,
+          "revenue": 4598.17,
+          "ctr": 0.01676564925792239,
+          "roas": 2.147072282405678
+        },
+        {
+          "date": "2025-01-07 00:00:00",
+          "campaign_name": "Men Bold Colors Drop",
+          "spend": 2221.3999999999996,
+          "impressions": 1511034,
+          "clicks": 17129.0,
+          "purchases": 180,
+          "revenue": 5682.77,
+          "ctr": 0.011335946113720803,
+          "roas": 2.558193031421627
+        }
+      ],
+      "summary_stats": {
+        "ctr_mean": 0.012732433334437496,
+        "ctr_median": 0.011913568435911903,
+        "roas_mean": 8.700553207631417,
+        "roas_median": 4.505146388599963
+      }
+    },
+    "by_creative": {
+      "columns": [
+        "creative_message",
+        "creative_type",
+        "impressions",
+        "clicks",
+        "ctr",
+        "purchases",
+        "revenue",
+        "roas"
+      ],
+      "top_n_by_impressions": [
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women bras!",
+          "creative_type": "Video",
+          "impressions": 5298123,
+          "clicks": 65044.0,
+          "purchases": 1695,
+          "revenue": 63559.41,
+          "spend": 7535.3,
+          "ctr": 0.012276800670728104,
+          "roas": 8.43488779477924
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men boxers you\u2019ll actually love.",
+          "creative_type": "Video",
+          "impressions": 5067567,
+          "clicks": 71230.0,
+          "purchases": 1340,
+          "revenue": 46935.78,
+          "spend": 9714.44,
+          "ctr": 0.014056054907611483,
+          "roas": 4.831547675419272
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women wire\u2011free bras.",
+          "creative_type": "Video",
+          "impressions": 4901915,
+          "clicks": 44476.0,
+          "purchases": 1163,
+          "revenue": 41880.69,
+          "spend": 7847.3,
+          "ctr": 0.009073188743582865,
+          "roas": 5.336955385928919
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women sports bras.",
+          "creative_type": "Image",
+          "impressions": 4893239,
+          "clicks": 65245.0,
+          "purchases": 1483,
+          "revenue": 61289.8,
+          "spend": 7334.28,
+          "ctr": 0.01333370391268442,
+          "roas": 8.356621236167696
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men boxers that fits right.",
+          "creative_type": "Image",
+          "impressions": 4845821,
+          "clicks": 73098.0,
+          "purchases": 1630,
+          "revenue": 54106.11,
+          "spend": 6121.33,
+          "ctr": 0.015084750344678436,
+          "roas": 8.838946764837054
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men boxers back in stock.",
+          "creative_type": "Image",
+          "impressions": 4837919,
+          "clicks": 63069.0,
+          "purchases": 952,
+          "revenue": 29030.64,
+          "spend": 7820.78,
+          "ctr": 0.013036390233073352,
+          "roas": 3.711987806842796
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women bras.",
+          "creative_type": "Video",
+          "impressions": 4836667,
+          "clicks": 46866.0,
+          "purchases": 1157,
+          "revenue": 43865.82,
+          "spend": 7817.08,
+          "ctr": 0.00968973055205165,
+          "roas": 5.611535253572946
+        },
+        {
+          "creative_message": "Hot & comfy: women sports bras now 20% off \u2014 feel the difference.",
+          "creative_type": "Image",
+          "impressions": 4681949,
+          "clicks": 54775.0,
+          "purchases": 1507,
+          "revenue": 62331.47,
+          "spend": 7526.8099999999995,
+          "ctr": 0.011699187667358188,
+          "roas": 8.281259922862409
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men briefs back in stock.",
+          "creative_type": "Video",
+          "impressions": 4629166,
+          "clicks": 62009.0,
+          "purchases": 1356,
+          "revenue": 44950.28,
+          "spend": 7203.62,
+          "ctr": 0.013395285457466852,
+          "roas": 6.239957132663855
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women boyshorts you\u2019ll actually love.",
+          "creative_type": "Image",
+          "impressions": 4515273,
+          "clicks": 51512.0,
+          "purchases": 1143,
+          "revenue": 47102.38,
+          "spend": 6301.32,
+          "ctr": 0.011408391031948677,
+          "roas": 7.4750020630598035
+        }
+      ],
+      "sparse_flags": [
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men athletic briefs!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men athletic briefs!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men athletic briefs!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men athletic briefs!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men boxers!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men boxers!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men boxers!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men boxers!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men briefs!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men briefs!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men briefs!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men briefs!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men inner vests!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men inner vests!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men inner vests!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men inner vests!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men trunks!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men trunks!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men trunks!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our men trunks!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women boyshorts!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women boyshorts!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women boyshorts!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women boyshorts!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women bras!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women bras!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women bras!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women bras!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women panties!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women panties!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women panties!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women panties!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women sports bras!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women sports bras!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women sports bras!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women sports bras!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women wire\u2011free bras!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women wire\u2011free bras!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women wire\u2011free bras!",
+          "sparse": false
+        },
+        {
+          "creative_message": "All\u2011day comfort, zero pinch \u2014 try our women wire\u2011free bras!",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable bamboo that moves with you \u2014 limited offer on women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable cotton that moves with you \u2014 limited offer on women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable microfiber that moves with you \u2014 limited offer on women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable modal that moves with you \u2014 limited offer on women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Breathable organic cotton that moves with you \u2014 limited offer on women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Confidence starts inside \u2014 elevate with women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men athletic briefs you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men athletic briefs you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men athletic briefs you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men athletic briefs you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men boxers you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men boxers you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men boxers you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men boxers you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men briefs you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men briefs you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men briefs you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men briefs you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men inner vests you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men inner vests you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men inner vests you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men inner vests you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men trunks you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men trunks you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 men trunks you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women boyshorts you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women boyshorts you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women boyshorts you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women boyshorts you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women bras you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women bras you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women bras you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women bras you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women panties you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women panties you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women panties you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women panties you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women sports bras you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women sports bras you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women sports bras you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women sports bras you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women wire\u2011free bras you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women wire\u2011free bras you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women wire\u2011free bras you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Cooling mesh panels for workouts \u2014 women wire\u2011free bras you\u2019ll actually love.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable bamboo \u2014 meet our women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable cotton \u2014 meet our women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable microfiber \u2014 meet our women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable modal \u2014 meet our women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Doctors recommend breathable organic cotton \u2014 meet our women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men athletic briefs now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men athletic briefs now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men athletic briefs now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men athletic briefs now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men boxers now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men boxers now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men boxers now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men boxers now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men briefs now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men briefs now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men briefs now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men briefs now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men inner vests now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men inner vests now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men inner vests now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men inner vests now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men trunks now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men trunks now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men trunks now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: men trunks now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women boyshorts now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women boyshorts now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women boyshorts now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women boyshorts now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women bras now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women bras now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women bras now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women bras now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women panties now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women panties now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women panties now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women panties now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women sports bras now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women sports bras now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women sports bras now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women sports bras now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women wire\u2011free bras now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women wire\u2011free bras now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women wire\u2011free bras now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Hot & comfy: women wire\u2011free bras now 20% off \u2014 feel the difference.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Invisible under tees \u2014 seamless women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men athletic briefs back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men athletic briefs back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men athletic briefs back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men athletic briefs back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men boxers back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men boxers back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men boxers back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men boxers back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men briefs back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men briefs back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men briefs back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men briefs back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men inner vests back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men inner vests back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men inner vests back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men inner vests back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men trunks back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men trunks back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men trunks back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling men trunks back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women boyshorts back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women boyshorts back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women boyshorts back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women boyshorts back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women bras back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women bras back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women bras back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women bras back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women panties back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women panties back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women panties back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women panties back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women sports bras back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women sports bras back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women sports bras back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women sports bras back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women wire\u2011free bras back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women wire\u2011free bras back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women wire\u2011free bras back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "No ride\u2011up guarantee \u2014 best\u2011selling women wire\u2011free bras back in stock.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Push comfort, not wires \u2014 everyday women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Seamless confidence for every day \u2014 new women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Stretch that snaps back \u2014 durable women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Summer\u2011ready essentials \u2014 sweat\u2011wicking women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men athletic briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men boxers.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men briefs.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men inner vests.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium men trunks.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women boyshorts.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women panties.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women sports bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Ultra\u2011soft waistband, no marks \u2014 premium women wire\u2011free bras.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men athletic briefs that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men athletic briefs that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men athletic briefs that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men athletic briefs that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men boxers that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men boxers that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men boxers that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men boxers that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men briefs that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men briefs that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men briefs that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men briefs that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men inner vests that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men inner vests that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men inner vests that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men inner vests that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men trunks that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men trunks that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men trunks that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 men trunks that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women boyshorts that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women boyshorts that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women boyshorts that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women boyshorts that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women bras that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women bras that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women bras that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women bras that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women panties that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women panties that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women panties that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women panties that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women sports bras that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women sports bras that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women sports bras that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women sports bras that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women wire\u2011free bras that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women wire\u2011free bras that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women wire\u2011free bras that fits right.",
+          "sparse": false
+        },
+        {
+          "creative_message": "Wire\u2011free ease, cloud\u2011soft cups \u2014 women wire\u2011free bras that fits right.",
+          "sparse": false
+        }
+      ]
+    },
+    "audience_cohort_metrics": {
+      "columns": [
+        "audience_type",
+        "impressions",
+        "ctr",
+        "roas",
+        "purchases"
+      ],
+      "rows": [
+        {
+          "audience_type": "Broad",
+          "impressions": 658866412,
+          "clicks": 8059098.0,
+          "purchases": 173790,
+          "revenue": 6155538.11,
+          "ctr": 0.012231763303180798,
+          "roas": NaN
+        },
+        {
+          "audience_type": "Lookalike",
+          "impressions": 315755380,
+          "clicks": 4218442.0,
+          "purchases": 90044,
+          "revenue": 3312891.06,
+          "ctr": 0.013359842039746085,
+          "roas": NaN
+        },
+        {
+          "audience_type": "Retargeting",
+          "impressions": 215614721,
+          "clicks": 2793724.0,
+          "purchases": 77310,
+          "revenue": 2797271.55,
+          "ctr": 0.012957018829897055,
+          "roas": NaN
+        }
+      ]
+    }
+  },
+  "warnings": [],
+  "metadata": {
+    "rows_loaded": 4500,
+    "columns_loaded": 15
+  }
+}
